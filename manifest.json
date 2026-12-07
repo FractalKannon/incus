@@ -1,0 +1,10 @@
+{
+	"id": "incus",
+	"name": "Incus",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Inspect vault link structure to separate clean note hierarchies from hidden circular reference loops and surface missing bridge links across research clusters.",
+	"author": "Sean Patrick Casey (FractalKannon)",
+	"authorUrl": "https://github.com/FractalKannon",
+	"isDesktopOnly": false
+}
